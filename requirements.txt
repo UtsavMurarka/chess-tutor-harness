@@ -1,0 +1,6 @@
+chess
+fastapi
+uvicorn
+openai
+httpx
+pytest
