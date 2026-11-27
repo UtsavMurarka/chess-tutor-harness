@@ -2,6 +2,8 @@
 
 A local, single-user chess puzzle trainer with an AI tutor. It picks Lichess puzzles that fit your rating and weak spots, shows your result instantly, and then a tutor explains the puzzle in the chat. Every fact the tutor states comes from Stockfish through tool calls. The app remembers your attempts and the tutor's notes, and uses them to choose the next puzzle and to brief the tutor.
 
+![Chess Tutor demo](assets/chessHarnessGIF.gif)
+
 ## Features
 
 - **Personal onboarding.** Pick a level or type your rating, and name the areas you find hard.
